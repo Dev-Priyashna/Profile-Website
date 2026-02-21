@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home - Priyashna Pillay</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header (was master page) -->
+  <header class="header">
+    <div class="header-left">
+      <img src="assets/logo.png" alt="Profile Picture" />
+      <div class="title"><strong>Priyashna Pillay/</strong> Software Engineering</div>
+    </div>
+    <nav>
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="projects.html">Projects</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Main content (Default.aspx content) -->
+  <main class="container">
+    <div class="main-container">
+      <div class="profile-container"> 
+        <div class="profile-image">
+          <img src="assets/ProfilePic.png" alt="Priyashna Pillay" />
+        </div>
+        <div class="profile-text">
+          <h1>Hello</h1>
+          <h2>Welcome to my website!</h2>
+          <p>My name is Priyashna Pillay</p>
+          <p>I’m a second-year BSc in Software Engineering student and a graduate with a  Higher Certificate in Software Development and graduated with Cum Laude. I was also honored as a Top Achiever.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Priyashna Pillay</footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="script.js"></script>
+</body>
+</html>
